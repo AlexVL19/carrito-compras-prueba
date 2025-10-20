@@ -1,0 +1,38 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "title": "Harry Potter y la Orden del Fénix",
+            "description": "Libro de ficción",
+            "price": 65000
+        },
+
+        {
+            "id": 2,
+            "title": "Orgullo y Prejuicio",
+            "description": "Libro de romance",
+            "price": 110000
+        },
+
+        {
+            "id": 3,
+            "title": "Viaje al Centro de la Tierra",
+            "description": "Libro de ficción",
+            "price": 32000
+        },
+
+        {
+            "id": 4,
+            "title": "Libro de Recetas",
+            "description": "Libro de cocina",
+            "price": 10000
+        },
+
+        {
+            "id": 5,
+            "title": "Archivo de las Tormentas",
+            "description": "Libro de ficción",
+            "price": 90000
+        }
+    ]
+}
