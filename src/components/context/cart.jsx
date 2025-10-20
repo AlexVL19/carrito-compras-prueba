@@ -38,13 +38,25 @@ export function CartProvider ({ children }) {
         setCart([]);
     }
 
+    const removeQuantity = () => {
+        const productsInCart = cart.map(products => {
+            return {
+                ...products,
+                quantity: products.quantity - 1
+            }
+        });
+
+        return setCart(productsInCart);
+    }
+
     // Devolvemos las funciones que le queramos pasar al proveedor para que pase las funciones al componente principal
     return (
         <CartContext.Provider value={{
             cart,
             addToCart,
             clearCart,
-            removeFromCart
+            removeFromCart,
+            removeQuantity
         }}>
             {children}
         </CartContext.Provider>

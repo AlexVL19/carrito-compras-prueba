@@ -19,7 +19,7 @@ function CartItem({ title, price, quantity, addToCart }) {
 
 export function Cart() {
   const cartCheckbox = useId(); //Creamos un identificador único para este botón
-  const { cart, clearCart, addToCart } = useCart(); //Hook personalizado
+  const { cart, clearCart, addToCart, removeQuantity } = useCart(); //Hook personalizado
   const [purchaseCompleted, setPurchaseCompleted] = useState(false); //Estado que verifica si ya hemos finalizado la compra o no. Falso por defecto
 
   //Sumamos el precio cada uno de los elementos en el carrito, acorde a su cantidad, dando como resultado un subtotal
@@ -88,6 +88,7 @@ export function Cart() {
             )}
 
             <button className="clear-button" onClick={clearCart}>Limpiar Carrito</button>
+            <button className="clear-button" onClick={removeQuantity}>Eliminar un producto</button>
           </>
         )}
       </aside>
